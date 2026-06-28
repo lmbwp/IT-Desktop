@@ -1,0 +1,51 @@
+/**
+ * ========================================
+ * 02_sidebar.qss - 侧边栏样式
+ * 作用：定义左侧导航菜单的样式，包括折叠/展开按钮、菜单项选中和悬停效果。
+ * 与标题栏同色以形成连贯的侧边区域。
+ * ========================================
+ */
+
+#sidebar {
+    background-color: #2b2b2b;           /* 与标题栏一致 */
+    border-top-left-radius: 12px;        /* 左上圆角 */
+    border-bottom-left-radius: 12px;     /* 左下圆角 */
+    padding: 10px 0;                     /* 上下内边距 */
+}
+
+/* 侧边栏内的所有 QPushButton（菜单项和折叠按钮） */
+#sidebar QPushButton {
+    background: transparent;
+    border: none;
+    color: #d4d4d4;
+    font-size: 14px;
+    text-align: left;                    /* 文字左对齐 */
+    padding: 10px 16px;
+    border-radius: 0;                    /* 无圆角，保持方块风格 */
+}
+
+/* 悬停效果 */
+#sidebar QPushButton:hover {
+    background-color: #3a3a3a;
+}
+
+/* 选中（checked）状态：高亮背景和左侧指示条 */
+#sidebar QPushButton:checked {
+    background-color: #3a3a3a;
+    border-left: 3px solid #4caf50;      /* 绿色高亮条 */
+}
+
+/* 折叠/展开按钮（☰）特殊样式 */
+#sidebar QPushButton#toggleBtn {
+    background: transparent;
+    border: none;
+    color: #d4d4d4;
+    font-size: 20px;
+    padding: 8px;
+    text-align: center;                  /* 居中对齐 */
+}
+
+#sidebar QPushButton#toggleBtn:hover {
+    background-color: #3a3a3a;
+    border-radius: 4px;                  /* 悬停时显示圆角 */
+}

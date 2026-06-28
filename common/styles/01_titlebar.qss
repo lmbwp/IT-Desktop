@@ -1,0 +1,43 @@
+/**
+ * ========================================
+ * 01_titlebar.qss - 标题栏样式
+ * 作用：定义自定义标题栏的背景、控件颜色和交互效果。
+ * 包含窗口标题、最小化、最大化、关闭按钮。
+ * ========================================
+ */
+
+#titleBar {
+    background-color: #2b2b2b;           /* 标题栏背景色 */
+    border-top-left-radius: 12px;        /* 左上圆角与容器一致 */
+    border-top-right-radius: 12px;       /* 右上圆角与容器一致 */
+    min-height: 40px;                    /* 最小高度 */
+    max-height: 40px;                    /* 最大高度（固定高度） */
+}
+
+/* 标题标签 */
+#titleBar QLabel {
+    color: #d4d4d4;                      /* 文字颜色 */
+    font-size: 14px;
+    padding-left: 12px;                  /* 左侧留白 */
+}
+
+/* 标题栏上的按钮（最小化、最大化、关闭） */
+#titleBar QPushButton {
+    background: transparent;             /* 透明背景，悬停时变色 */
+    border: none;
+    color: #d4d4d4;
+    font-size: 16px;
+    padding: 6px 12px;
+    border-radius: 4px;                  /* 微圆角 */
+}
+
+/* 悬停效果 */
+#titleBar QPushButton:hover {
+    background-color: #3a3a3a;           /* 悬停时变亮 */
+}
+
+/* 关闭按钮的特殊悬停效果（红色） */
+#titleBar QPushButton#closeBtn:hover {
+    background-color: #e81123;           /* Windows 风格的红色 */
+    color: white;
+}

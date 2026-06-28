@@ -1,0 +1,27 @@
+/**
+ * ========================================
+ * 05_tables.qss - 表格样式
+ * 作用：定义 QTableWidget 及其表头、单元格的样式。
+ * 用于数据列表展示。
+ * ========================================
+ */
+
+QTableWidget {
+    background-color: #252525;
+    color: #d4d4d4;
+    gridline-color: #3a3a3a;             /* 网格线颜色 */
+    alternate-background-color: #2b2b2b; /* 交替行颜色 */
+    selection-background-color: #3a3a3a; /* 选中行背景 */
+}
+
+QTableWidget::item {
+    padding: 5px;                        /* 单元格内边距 */
+}
+
+/* 表头 */
+QHeaderView::section {
+    background-color: #2b2b2b;
+    color: #d4d4d4;
+    padding: 6px;
+    border: 1px solid #3a3a3a;           /* 表头边框 */
+}

@@ -1,0 +1,56 @@
+/**
+ * ========================================
+ * 04_cards.qss - 卡片与进度条样式
+ * 作用：定义仪表板中数据卡片、进度条（渠道占比）的样式。
+ * 这些组件用于展示统计信息。
+ * ========================================
+ */
+
+/* 卡片容器 */
+.card {
+    background-color: #2b2b2b;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 4px;
+}
+
+/* 卡片标题（如 "Sessions"） */
+.card-title {
+    color: #aaaaaa;
+    font-size: 13px;
+    text-transform: uppercase;           /* 全部大写 */
+    letter-spacing: 0.5px;               /* 字间距 */
+}
+
+/* 卡片数值（如 "24k"） */
+.card-value {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* 卡片变化百分比（如 "+8.5%"） */
+.card-change {
+    color: #4caf50;                      /* 正增长绿色 */
+    font-size: 13px;
+}
+
+/* 负增长时使用红色 */
+.card-change.negative {
+    color: #f44336;
+}
+
+/* 进度条（用于渠道占比） */
+QProgressBar {
+    background-color: #3a3a3a;
+    border: none;
+    border-radius: 4px;
+    height: 8px;
+    text-align: center;                  /* 文字居中（虽然不显示） */
+}
+
+/* 进度条填充块 */
+QProgressBar::chunk {
+    background-color: #4caf50;           /* 默认绿色 */
+    border-radius: 4px;
+}
